@@ -1,0 +1,36 @@
+> minikube version
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+
+> winget list --id Kubernetes.minikube --accept-source-agreements
+Имя                                                                ИД                  Версия Источник
+-------------------------------------------------------------------------------------------------------
+Kubernetes - Minikube - A Local Kubernetes Development Environment Kubernetes.minikube 1.39.0 winget
+
+> minikube status -p sentiment-lab
+sentiment-lab
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
+
+sentiment-lab-m02
+type: Worker
+host: Running
+kubelet: Running
+
+
+> kubectl --context sentiment-lab get nodes -o wide
+NAME                STATUS   ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                              CONTAINER-RUNTIME
+sentiment-lab       Ready    control-plane   14m   v1.37.0   192.168.58.2   <none>        Debian GNU/Linux 12 (bookworm)   6.18.58.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+sentiment-lab-m02   Ready    <none>          13m   v1.37.0   192.168.58.3   <none>        Debian GNU/Linux 12 (bookworm)   6.18.58.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+
+> minikube addons list -p sentiment-lab | Select-String "metrics-server|ingress"
+
+│ [32mingress[0m                     │ [32msentiment-lab[0m │ [32menabled ✅[0m │ [32mKubernetes[0m                             │
+│ ingress-dns                 │ sentiment-lab │ disabled   │ minikube                               │
+│ [32mmetrics-server[0m              │ [32msentiment-lab[0m │ [32menabled ✅[0m │ [32mKubernetes[0m                             │
+
+
+

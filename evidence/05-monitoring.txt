@@ -1,0 +1,21 @@
+> helm --kube-context sentiment-lab list -n monitoring
+NAME      	NAMESPACE 	REVISION	UPDATED                              	STATUS  	CHART                       	APP VERSION
+prometheus	monitoring	1       	2026-12-05 17:48:09.1150177 +0300 MSK	deployed	kube-prometheus-stack-94.5.0	v0.95.2    
+
+> kubectl --context sentiment-lab -n monitoring get pods
+NAME                                                   READY   STATUS    RESTARTS   AGE
+prometheus-grafana-df5694495-rtvj2                     3/3     Running   0          13m
+prometheus-kube-prometheus-operator-5986df5656-56n4m   1/1     Running   0          13m
+prometheus-kube-state-metrics-cb5d78584-46slq          1/1     Running   0          13m
+prometheus-prometheus-kube-prometheus-prometheus-0     2/2     Running   0          12m
+prometheus-prometheus-node-exporter-25n82              1/1     Running   0          13m
+prometheus-prometheus-node-exporter-qk7tk              1/1     Running   0          13m
+
+> kubectl --context sentiment-lab -n sentiment get servicemonitor,configmap
+NAME                                             AGE
+servicemonitor.monitoring.coreos.com/sentiment   11m
+
+NAME                            DATA   AGE
+configmap/kube-root-ca.crt      1      11m
+configmap/sentiment-dashboard   1      11m
+

@@ -1,0 +1,6 @@
+http://10.244.1.11:8081/actuator/prometheus up
+http://10.244.0.11:8081/actuator/prometheus up
+http://10.244.0.9:8081/actuator/prometheus up
+http://10.244.1.14:8081/actuator/prometheus up
+http://10.244.0.8:8081/actuator/prometheus up
+http://10.244.1.15:8081/actuator/prometheus up

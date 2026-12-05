@@ -1,0 +1,60 @@
+2026-12-05 18:01:24 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          11m
+2026-12-05 18:01:34 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          11m
+2026-12-05 18:01:44 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          11m
+2026-12-05 18:01:54 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          11m
+2026-12-05 18:02:04 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          12m
+2026-12-05 18:02:15 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          12m
+2026-12-05 18:02:25 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         3          12m
+2026-12-05 18:02:35 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         6          12m
+2026-12-05 18:02:45 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         6          12m
+2026-12-05 18:02:56 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         6          12m
+2026-12-05 18:03:06 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         6          13m
+2026-12-05 18:03:16 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 616%/60%   3         6         6          13m
+2026-12-05 18:03:26 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          13m
+2026-12-05 18:03:36 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          13m
+2026-12-05 18:03:46 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          13m
+2026-12-05 18:03:57 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          13m
+2026-12-05 18:04:07 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          14m
+2026-12-05 18:04:17 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 805%/60%   3         6         6          14m
+2026-12-05 18:04:27 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 174%/60%   3         6         6          14m
+2026-12-05 18:04:37 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 174%/60%   3         6         6          14m

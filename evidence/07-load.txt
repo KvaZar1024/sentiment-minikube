@@ -1,0 +1,8 @@
+Duration: 120s | Responses: 115527
+sentiment-77475fbff6-bxt7b: 2174
+sentiment-77475fbff6-d7875: 2177
+sentiment-77475fbff6-n9nlg: 36335
+sentiment-77475fbff6-pw8dv: 2175
+sentiment-77475fbff6-rvmnx: 36334
+sentiment-77475fbff6-w5nwc: 36332
+Errors: 0

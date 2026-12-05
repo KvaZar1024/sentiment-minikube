@@ -1,0 +1,25 @@
+> kubectl --context sentiment-lab -n sentiment get deploy,pods,svc,ingress,hpa -o wide
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES            SELECTOR
+deployment.apps/sentiment   3/3     3            3           11m   sentiment    sentiment:1.0.2   app=sentiment
+
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE                NOMINATED NODE   READINESS GATES
+pod/sentiment-77475fbff6-n9nlg   1/1     Running   0          4m15s   10.244.1.11   sentiment-lab-m02   <none>           <none>
+pod/sentiment-77475fbff6-rvmnx   1/1     Running   0          4m34s   10.244.0.8    sentiment-lab       <none>           <none>
+pod/sentiment-77475fbff6-w5nwc   1/1     Running   0          3m56s   10.244.0.9    sentiment-lab       <none>           <none>
+
+NAME                        TYPE           CLUSTER-IP       EXTERNAL-IP   PORT(S)           AGE   SELECTOR
+service/sentiment           LoadBalancer   10.111.211.171   127.0.0.1     18081:32196/TCP   11m   app=sentiment
+service/sentiment-metrics   ClusterIP      10.99.66.56      <none>        8081/TCP          11m   app=sentiment
+
+NAME                                  CLASS   HOSTS   ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/sentiment   nginx   *       192.168.58.2   80      11m
+
+NAME                                            REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/sentiment   Deployment/sentiment   cpu: 10%/60%   3         6         3          11m
+
+> kubectl --context sentiment-lab -n sentiment top pods
+NAME                         CPU(cores)   MEMORY(bytes)   
+sentiment-77475fbff6-n9nlg   4m           157Mi           
+sentiment-77475fbff6-rvmnx   6m           157Mi           
+sentiment-77475fbff6-w5nwc   5m           154Mi           
+

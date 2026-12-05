@@ -1,0 +1,9 @@
+Duration: 120s | Responses: 15551
+errors: 80566
+sentiment-77475fbff6-5q2rm: 13
+sentiment-77475fbff6-lw5dr: 13
+sentiment-77475fbff6-n9nlg: 5171
+sentiment-77475fbff6-rhtg9: 15
+sentiment-77475fbff6-rvmnx: 5169
+sentiment-77475fbff6-w5nwc: 5170
+Errors: 80566

@@ -1,0 +1,60 @@
+2026-12-05 17:57:54 +03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: <unknown>/60%   3         6         3          7m53s
+2026-12-05 17:58:04 +03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: <unknown>/60%   3         6         3          8m3s
+2026-12-05 17:58:14 +03:00
+NAME        REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: <unknown>/60%   3         6         3          8m13s
+2026-12-05 17:58:24 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          8m23s
+2026-12-05 17:58:34 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          8m34s
+2026-12-05 17:58:45 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          8m44s
+2026-12-05 17:58:55 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          8m54s
+2026-12-05 17:59:05 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          9m4s
+2026-12-05 17:59:15 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 194%/60%   3         6         3          9m14s
+2026-12-05 17:59:25 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         3          9m24s
+2026-12-05 17:59:35 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         6          9m35s
+2026-12-05 17:59:46 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         6          9m45s
+2026-12-05 17:59:56 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         6          9m55s
+2026-12-05 18:00:06 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         6          10m
+2026-12-05 18:00:16 +03:00
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 600%/60%   3         6         6          10m
+2026-12-05 18:00:26 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 14%/60%   3         6         6          10m
+2026-12-05 18:00:36 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 14%/60%   3         6         6          10m
+2026-12-05 18:00:46 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 14%/60%   3         6         6          10m
+2026-12-05 18:00:56 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 14%/60%   3         6         6          10m
+2026-12-05 18:01:06 +03:00
+NAME        REFERENCE              TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+sentiment   Deployment/sentiment   cpu: 14%/60%   3         6         6          11m

@@ -1,0 +1,48 @@
+> curl.exe -si http://127.0.0.1:18082/api/sentiment?text=hello
+HTTP/1.1 200 
+Date: Sat, 05 Dec 2026 15:01:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Served-By: sentiment-77475fbff6-rvmnx
+
+{"sentiment":"positive"}
+
+> curl.exe -si http://127.0.0.1:18082/api/sentiment?text=terrible
+HTTP/1.1 200 
+Date: Sat, 05 Dec 2026 15:01:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Served-By: sentiment-77475fbff6-w5nwc
+
+{"sentiment":"negative"}
+
+> curl.exe -si http://127.0.0.1:18082/api/sentiment?text=today
+HTTP/1.1 200 
+Date: Sat, 05 Dec 2026 15:01:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Served-By: sentiment-77475fbff6-w5nwc
+
+{"sentiment":"neutral"}
+
+> curl.exe -si http://127.0.0.1:18082/api/sentiment?text=
+HTTP/1.1 400 
+Date: Sat, 05 Dec 2026 15:01:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+
+{"timestamp":"2026-12-05T15:01:23.594+00:00","status":400,"error":"Bad Request","path":"/api/sentiment"}
+
+> curl.exe -si http://127.0.0.1:18081/api/sentiment?text=hello
+HTTP/1.1 200 
+X-Served-By: sentiment-77475fbff6-w5nwc
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 05 Dec 2026 15:01:23 GMT
+
+{"sentiment":"positive"}
+

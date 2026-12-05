@@ -1,0 +1,6 @@
+grafana:
+  sidecar:
+    dashboards:
+      searchNamespace: ALL
+alertmanager:
+  enabled: false
